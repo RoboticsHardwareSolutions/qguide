@@ -1,4 +1,5 @@
 /readme_gen/.idea/
 /el_checker/__pycache__/
 /el_checker/.idea/
-/el_specgen/__pycache__/
+/el_gen/__pycache__/
+/el_gen/boards/__pycache__/
